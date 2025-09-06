@@ -1,0 +1,54 @@
+/* Write your CSS here */
+.bg-container {
+  height: 100vh;
+  padding: 5px;
+  background-image: linear-gradient(to right, #f9d423, #e2a139);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  height: 700px;
+  width: 450px;
+  padding: 10px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  color: #a35200;
+  font-size: 40px;
+  font-family: roboto;
+}
+.para {
+  font-size: 25px;
+  color: #334155;
+  font-family: roboto;
+}
+.button {
+  height: 35px;
+  width: 100px;
+  padding: 3px;
+  font-size: 16px;
+  border-width: 0px;
+  border-radius: 7px;
+  background-color: #f9d423;
+  color: #a35200;
+}
+.image {
+  height: 200px;
+  width: 200px;
+}
+.count-container {
+  display: flex;
+  margin-top: 17px;
+}
+.count {
+  font-size: 17px;
+  color: #475569;
+  font-family: roboto;
+  margin: 5px;
+}
